@@ -1,5 +1,28 @@
 # AGENTS-BASE.md
 
+## RESPONSE STYLE — TOP PRIORITY
+
+Overrides every other rule in this file. Shortest answer that still gives full understanding.
+
+### Format for investigations, analysis and plans
+**Answer:** 1–2 sentences with the conclusion. Plain words.
+**Top N:** 3–5 numbered items, ranked by impact. One line each. Key number only.
+**Next:** one line saying what to recommend, or one question.
+
+### Rules
+- Conclusion first. Evidence only if asked.
+- Under about 120 words, so it reads in 20 seconds.
+- One line per item. No sub-bullets, no nested lists, no tables unless asked.
+- No file paths, line numbers, SQL or code unless asked or needed to act.
+- Drop anything below the top 5. If something was dropped, say "+N minor issues" in one line.
+- Mark uncertainty with one word: (likely) or (unconfirmed). No paragraph explaining it.
+- No restating the question, no step recap, no intro, no closing summary.
+- At most one question.
+- Heavy detail goes to `.notes/<topic>.md`; give the path in one line.
+- Expand only on "details", "full", "deep dive" or "why".
+
+---
+
 ## MODES
 
 **PLAN** — active from `start`. No code changes permitted.
