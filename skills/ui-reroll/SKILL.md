@@ -1,8 +1,3 @@
-# SKILL.md
-
-Copy everything in the block below into a skill file, for example .opencode/skills/ui-variants/SKILL.md.
-
-```markdown
 ---
 name: ui-variants
 description: Builds disposable tabbed HTML variants of a screen or component, one variant per design axis, so the user can see which design priority feels right. Use when the user points at part of the app (named, or an annotated screenshot) and wants design alternatives, or wants to refine or merge variants from an earlier round.
@@ -90,4 +85,3 @@ The user may like parts of different variants and ask to merge them. Treat this 
 ## Final message
 
 After writing the file, reply briefly: the file path, then one line per tab saying what it pushes and what it costs. Do not rank the variants or pick a favourite. If the user asks which one you would choose, answer with one reason rooted in how the component is used.
-```
