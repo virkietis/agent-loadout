@@ -84,4 +84,4 @@ The user may like parts of different variants and ask to merge them. Treat this 
 
 ## Final message
 
-After writing the file, reply briefly: the file path, then one line per tab saying what it pushes and what it costs. Do not rank the variants or pick a favourite. If the user asks which one you would choose, answer with one reason rooted in how the component is used.
+After writing the file, reply briefly: the file path, then one line per tab saying what it pushes and what it costs. Always add one clickable link that opens the file in the browser: markdown, absolute path, forward slashes, no other links. Example: `[Open variants](file:///C:/repo/temp-design/dashboard-items-panel-round-1.html)`. Do not rank the variants or pick a favourite. If the user asks which one you would choose, answer with one reason rooted in how the component is used.
